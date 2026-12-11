@@ -1,1 +1,1 @@
-# FCS
+Practical lab file for Fundamentals of Computer Science (26CSE0107) at Chitkara University (Batch-2026), covering Linux CLI, GCC and Makefiles, process and memory management, Git/GitHub workflows, virtualization, cloud computing, shell scripting, and system diagnostics.
